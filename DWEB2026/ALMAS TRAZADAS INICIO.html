@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+	
+	<title>Almas trazadas</title>
+
+<style type="text/css">
+	.my_cover
+	{
+		width: 100%;
+		height: 500px;
+		object-fit: cover;
+	}
+	.container
+	{
+		width: 100%;
+		height: 500px;
+		position: relative;
+	}
+	.container p
+	{
+		position: absolute;
+		left: 50%;
+		top: 50%;
+		transform: translate(-50px, -50%);
+		background: transparent;
+		color: black;
+		font-size: 60px;
+		font-family: courier;
+		text-decoration: none;
+	}
+</style>
+
+<style> 
+	ul 
+  {
+		list-style-type: none;
+		margin: 0;
+		padding: 0;
+		overflow: hidden;
+		background-color: #333333;
+	}
+	li 
+	{
+		float: left;
+	}
+	li a 
+	{
+		display: block;
+    color: white;
+    text-align: center;
+    padding: 16px;
+    text-decoration: none;
+  }
+  li a:hover
+  {
+    background-color: #111111; 
+    font-size: 32px;
+  }
+  hr
+  {
+    height:6px;
+    background-color:white;
+    border: none;
+  }
+
+ul li a 
+{
+  font-family: "courier";
+  font-size: 22px;
+  color: blueviolet;
+}
+
+.menu-vertical 
+{
+  width: 220px;
+  position: fixed;    
+  top: 15px;          
+  right: 15px;        
+  z-index: 1000;      
+}
+
+.boton-menu 
+{
+  width: 100%;
+  padding: 10px;
+  background-color: white;
+  color: black;
+  border: 10;
+  text-align: center;
+  font-family: courier;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.subopciones {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background-color: White;
+  display: none;
+}
+
+.subopciones li {
+  display: block;
+  width: 100%;
+  float: none;     
+}
+
+.subopciones li a {
+  display: block;
+  width: 100%;
+  padding: 12px 15px;
+  color: black;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+	.subopciones li a:hover 
+	{
+		background-color: lightblue;
+	}
+	.mostrar
+	{
+		display: block;
+	}
+</style>
+
+<style>
+	
+	* {
+  box-sizing: border-box;
+}
+
+div.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+div.gallery-item {
+  margin: 5px;
+  border: 5px solid #00FFFF;
+  width: calc(25% - 20px);
+}
+div.gallery-item:hover {
+  border: 1px solid #777;
+}
+
+div.gallery-item img {
+  width: 100%;
+  height: 80%%;
+}
+
+div.gallery-item div.desc {
+  padding: 15px;
+  text-align: center;
+}
+
+@media only screen and (max-width: 768px) {
+  div.gallery-item {
+    width: calc(50% - 20px);
+  }
+}
+
+@media only screen and (max-width: 480px) {
+  div.gallery-item {
+    width: calc(100% - 20px);
+  }
+
+</style>
+
+<style>
+
+  P {font-family: courier; line-height: 1.5; text-align: justify;}
+  h2 {font-family: courier; line-height: 1.5; text-align: center;}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+	<img class="my_cover"src="imagen1.jpg">
+</div>
+
+<h1 style= "font-family: courier; font-size: 400%; color: black; text-align: center;";>Almas <br> <span style="color:black; font-family: courier; "> Trazadas</span></h1>
+
+<nav class="menu-vertical">
+  <button class="boton-menu" onclick="abrirMenu()">MENÚ</button>
+  
+  <ul id="mis-opciones" class="subopciones">
+    <li><a href="ALMAS TRAZADAS INICIO.html">Inicio</a></li>
+    <li><a href="Editorial.html">Editorial</a></li>
+    <li><a href="Eventos.html">Eventos</a></li>
+    <li><a href="Nosotras.html">Sobre nosotras</a></li>
+    <li><a href="Galeria.html">Galeria</a></li>
+  </ul>
+  <script>
+  function abrirMenu() {
+    document.getElementById("mis-opciones").classList.toggle("mostrar");
+  }
+</script>
+</nav>
+
+<br>
+
+<p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed a neque cursus, tincidunt lacus id, pharetra est. Nulla sit amet mauris dapibus, iaculis lacus id, luctus augue. Morbi blandit gravida nibh. Cras aliquet, nisi in pellentesque consequat, turpis elit imperdiet mauris, ac vehicula ex ipsum vel metus. Phasellus sit amet interdum ligula, ac tempus leo. Praesent nunc magna, efficitur eget eleifend in, iaculis eget eros. Aliquam rutrum ex nibh, ac mollis mi fermentum convallis. Sed convallis efficitur felis ac molestie. Duis sagittis metus eget metus iaculis, semper blandit ipsum vulputate. Nullam convallis posuere varius. Phasellus tempor sed ex in lobortis. Sed nec convallis erat. In non varius turpis.</p>
+
+<br>
+
+<div style="background-color: black; font-family: courier; color: white; font-size: 40px;"> NOVEDADES</div>
+
+<br>
+
+<div class="gallery">
+  <div class="gallery-item">
+  <a target="Alicia.html" href="Alicia.html">
+    <img src="imagen5.jpg" alt="alicia" width="600" height="400">
+  </a>
+  <div class="desc">Alicia en el país de las maravillas</div>
+</div>
+
+<div class="gallery-item">
+  <a target="_blank" href="Home.jpg">
+    <img src="Home.jpg" alt="HOME" width="600" height="400">
+  </a>
+  <div class="desc">HOME</div>
+</div>
+<div class="gallery-item">
+  <a target="_blank" href="Who!.jpg">
+    <img src="Who!.jpg" alt="WHO!" width="600" height="400">
+  </a> 
+  <div class="desc">WHO! </div> 
+</div>
+<div class="gallery-item">
+  <a target="_blank" href="Why....jpg">
+    <img src="Why....jpg" alt="WHY..." width="600" height="400">
+  </a>
+  <div class="desc">WHY...</div>
+</div>
+<div class="gallery-item">
+  <a target="_blank" href="How.jpg">
+    <img src="How.jpg" alt="HOW?" width="600" height="400">
+  </a>
+  <div class="desc">HOW?</div>
+</div>
+<div class="gallery-item">
+  <a target="_blank" href="1999.jpg">
+    <img src="1999.jpg" alt="19.99" width="600" height="400">
+  </a>
+  <div class="desc">19.99</div>
+</div>
+<div class="gallery-item">
+  <a target="_blank" href="No genre.jpg">
+    <img src="No genre.jpg" alt="No Genre" width="600" height="400">
+  </a>
+  <div class="desc">No Genre</div>
+</div>
+<div class="gallery-item">
+  <a target="_blank" href="The Action.jpg">
+    <img src="The Action.jpg" alt="The Action" width="600" height="400">
+  </a>
+  <div class="desc">The Action</div>
+</div>
+
+</div>
+
+<br>
+
+<div style="background-color: black; font-family: courier; color: white; font-size: 40px;">NOTICIAS Y EVENTOS</div>
+
+<br>
+
+<p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed a neque cursus, tincidunt lacus id, pharetra est. Nulla sit amet mauris dapibus, iaculis lacus id, luctus augue. Morbi blandit gravida nibh. Cras aliquet, nisi in pellentesque consequat, turpis elit imperdiet mauris, ac vehicula ex ipsum vel metus. Phasellus sit amet interdum ligula, ac tempus leo. Praesent nunc magna, efficitur eget eleifend in, iaculis eget eros. Aliquam rutrum ex nibh, ac mollis mi fermentum convallis. Sed convallis efficitur felis ac molestie. Duis sagittis metus eget metus iaculis, semper blandit ipsum vulputate. Nullam convallis posuere varius. Phasellus tempor sed ex in lobortis. Sed nec convallis erat. In non varius turpis.</p>
+
+<br>
+
+<div style="background-color: black; font-family: courier; color: white; font-size: 40px;">CONTÁCTANOS</div>
+
+<br>
+
+
+<footer style="background-color: lightblue; width: 100%; height: 100%; position: center;">
+<br>
+  <p>Sigueneos en nuestras redes soiales</p>
+  <br>
+
+  </footer>
+
+</body>
+
+</html>

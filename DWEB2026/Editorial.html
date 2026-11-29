@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Editorial AT</title>
+
+<style>
+	ul {
+		list-style-type: none;
+		margin: 0;
+		padding: 0;
+		overflow: hidden;
+		background-color: #333333;
+	}
+	li 
+	{
+		float: left;
+	}
+	li a 
+	{
+		display: block;
+		color: white;
+		text-align: center;
+		padding: 16px;
+		text-decoration: none;
+	}
+	li a:hover {
+		background-color: #111111; font-size: 32px;
+	}
+	hr{
+  height:6px; 
+  background-color:white;
+  border: none;
+}
+
+ul li a {
+  font-family: "courier";
+  font-size: 22px;
+  color: blueviolet;
+}
+
+.menu-vertical {
+  width: 220px;
+  position: fixed;    
+  top: 15px;          
+  right: 15px;        
+  z-index: 1000;      
+}
+
+.boton-menu {
+  width: 100%;
+  padding: 10px;
+  background-color: white;
+  color: black;
+  border: 10;
+  text-align: center;
+  font-family: courier;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.subopciones {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background-color: White;
+  display: none;
+}
+
+.subopciones li {
+  display: block;
+  width: 100%;
+  float: none;     
+}
+
+.subopciones li a {
+  display: block;
+  width: 100%;
+  padding: 12px 15px;
+  color: black;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+	.subopciones li a:hover 
+	{
+		background-color: lightblue;
+	}
+	.mostrar
+	{
+		display: block;
+	}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="menu-vertical">
+  <button class="boton-menu" onclick="abrirMenu()">MENÚ</button>
+  
+  <ul id="mis-opciones" class="subopciones">
+    <li><a href="ALMAS TRAZADAS INICIO.html">Inicio</a></li>
+    <li><a href="Editorial.html">Editorial</a></li>
+    <li><a href="Eventos.html">Eventos</a></li>
+    <li><a href="Nosotras.html">Sobre nosotras</a></li>
+    <li><a href="Galeria.html">Galeria</a></li>
+  </ul>
+  <script>
+  function abrirMenu() {
+    document.getElementById("mis-opciones").classList.toggle("mostrar");
+  }
+</script>
+</nav>
+
+<div style="background-color: lightblue;color:black;padding:20px;"> <br> <br><h1 style="text-align:center;font-family:courier">EDITORIAL</h1> <br>
+</div> 
+<br>
+<p>Aquí va otro texto cool eso creo, no se</p>
+
+<a href="Alicia.html">Alicia en el país de las maravillas</a>
+
+</body>
+</html>
