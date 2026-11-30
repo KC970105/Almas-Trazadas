@@ -114,6 +114,49 @@ ul li a {
 
 </style>
 
+<style>
+  
+  * {
+  box-sizing: border-box;
+}
+
+div.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+div.gallery-item {
+  margin: 5px;
+  border: 5px solid #00FFFF;
+  width: calc(25% - 20px);
+}
+div.gallery-item:hover {
+  border: 1px solid #777;
+}
+
+div.gallery-item img {
+  width: 100%;
+  height: 80%%;
+}
+
+div.gallery-item div.desc {
+  padding: 15px;
+  text-align: center;
+}
+
+@media only screen and (max-width: 768px) {
+  div.gallery-item {
+    width: calc(50% - 20px);
+  }
+}
+
+@media only screen and (max-width: 480px) {
+  div.gallery-item {
+    width: calc(100% - 20px);
+  }
+
+</style>
+
 </head>
 
 <body>
@@ -147,6 +190,29 @@ ul li a {
 
 <div style="background-color:black;color:white;padding:20px;"> <br> <br><h1 style="text-align:center;font-family:courier">CLÁSICOS</h1> <br>
 </div> 
+
+<br>
+
+<div class="gallery">
+  <div class="gallery-item">
+  <a target="Alicia.html" href="Alicia.html">
+    <img src="titulo3.jpg" alt="alicia" width="600" height="400">
+  </a>
+  <div class="desc">Alicia en el país de las maravillas</div>
+</div>
+
+<div class="gallery-item">
+  <a target="_blank" href="Home.jpg">
+    <img src="titulo2.jpg" alt="Cenicienta" width="600" height="400">
+  </a>
+  <div class="desc">Cenicienta</div>
+</div>
+<div class="gallery-item">
+  <a target="_blank" href="Who!.jpg">
+    <img src="titulo1.jpg" alt="Caprecucita Roja" width="600" height="400">
+  </a> 
+  <div class="desc">Caperucita roja </div> 
+</div>
 
 <br>
 
