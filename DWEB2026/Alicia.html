@@ -114,24 +114,19 @@ ul li a {
 
 </style>
 
-<style>
-body, html {
-  height: 100%;
-  margin: 0;
-}
-
-.bg {
-  /* The image used */
-  background-image: url("imagen7.jpg");
-
-  /* Full height */
-  height: 200%; 
-
-  /* Center and scale the image nicely */
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
-}
+<style type="text/css">
+  .my_cover
+  {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+  }
+  .container
+  {
+    width: 100%;
+    height: 500px;
+    position: relative;
+  }
 </style>
 
 <style>
@@ -167,8 +162,9 @@ body, html {
 </script>
 </nav>
 
-<div class="bg"></div>
-
+<div class="container">
+  <img class="my_cover"src="imagen7.jpg">
+</div>
 
 <br>
 
