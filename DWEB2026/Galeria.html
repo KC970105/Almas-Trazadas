@@ -3,6 +3,20 @@
 <head>
 	<title>Galeria</title>
 
+<style type="text/css">
+  .my_cover
+  {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+  }
+  .container
+  {
+    width: 100%;
+    height: 500px;
+    position: relative;
+  }
+
 <style>
 body, html {
   height: 100%;
@@ -116,9 +130,42 @@ ul li a {
 
 </style>
 
+<style>
+div.gallery {
+  border: 1px solid #ccc;
+}
+
+div.gallery:hover {
+  border: 1px solid #777;
+}
+
+div.gallery img {
+  width: 100%;
+  height: auto;
+}
+
+div.desc {
+  padding: 15px;
+  text-align: center;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.responsive {
+  padding: 0 6px;
+  float: left;
+  width: 24.99999%;
+</style>
+
 </head>
 
 <body>
+
+<div class="container">
+  <img class="my_cover"src="banner1.jpg">
+</div>
 
 <nav class="menu-vertical">
   <button class="boton-menu" onclick="abrirMenu()">MENÚ</button>
@@ -136,6 +183,50 @@ ul li a {
   }
 </script>
 </nav>
+
+<br>
+
+<div style="background-color: black; color: white; font-family: courier; font-size: 30px; position: center;">Imágenes</div>
+
+<br>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="imagen8.jpg" href="imagen8.jpg">
+      <img src="imagen8.jpg" alt="Alicia" width="600" height="400">
+    </a>
+    <div class="desc">ALICIA</div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="imagen9.jpg" href="imagen9.jpg">
+      <img src="imagen9.jpg" alt="La Reina de Corazones" width="600" height="400">
+    </a>
+    <div class="desc">LA REINA DE CORAZONES</div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="imagen6.jpg" href="imagen6.jpg">
+      <img src="imagen6.jpg" alt="El conejo" width="600" height="400">
+    </a>
+    <div class="desc">EL CONEJO</div>
+  </div>
+</div>
+
+<div class="clearfix"></div>
+
+<div style="padding:6px;">
+
+  <br>
+
+<div style="background-color: black; color: white; font-family: courier; font-size: 30px; position: center;">Vídeos</div>
+
+<br>
+
 <iframe width="560" height="315" src="https://www.youtube.com/embed/x0u0zPdA9KI?si=r361IjqBAyZWT86E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 <div class="bg"></div>
 
