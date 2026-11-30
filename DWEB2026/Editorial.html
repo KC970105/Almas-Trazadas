@@ -4,24 +4,19 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>Editorial AT</title>
 
-<style>
-body, html {
-  height: 100%;
-  margin: 0;
-}
-
-.bg {
-  /* The image used */
-  background-image: url("baner.jpg");
-
-  /* Full height */
-  height: 50%; 
-
-  /* Center and scale the image nicely */
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
-}
+<style type="text/css">
+  .my_cover
+  {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+  }
+  .container
+  {
+    width: 100%;
+    height: 500px;
+    position: relative;
+  }
 </style>
 
 <style>
@@ -113,9 +108,19 @@ ul li a {
 
 </style>
 
+<style>
+
+  p {font-family: courier; line-height: 1.5; text-align: justify;}
+
+</style>
+
 </head>
 
 <body>
+
+<div class="container">
+  <img class="my_cover"src="banner3.jpg">
+</div>
 
 <nav class="menu-vertical">
   <button class="boton-menu" onclick="abrirMenu()">MENÚ</button>
@@ -134,14 +139,32 @@ ul li a {
 </script>
 </nav>
 
-<div class="bg"></div>
-
-<div style="background-color: lightblue;color:black;padding:20px;"> <br> <br><h1 style="text-align:center;font-family:courier">EDITORIAL</h1> <br>
-</div> 
 <br>
+
 <p>Aquí va otro texto cool eso creo, no se</p>
 
-<a href="Alicia.html">Alicia en el país de las maravillas</a>
+<br>
+
+<div style="background-color:black;color:white;padding:20px;"> <br> <br><h1 style="text-align:center;font-family:courier">CLÁSICOS</h1> <br>
+</div> 
+
+<br>
+
+<div style="background-color:black; color:white;padding:20px;"> <br> <br><h1 style="text-align:center;font-family:courier">JUVENIL</h1> <br>
+</div> 
+
+<p> Próximamente </p>
+
+<br>
+
+<div style="background-color: black ;color:white;padding:20px;"> <br> <br><h1 style="text-align:center;font-family:courier">INFANTIL</h1> <br>
+</div> 
+
+<br>
+
+<p> Próximamente </p>
+
+<br>
 
 </body>
 </html>
